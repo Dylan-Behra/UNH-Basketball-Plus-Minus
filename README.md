@@ -20,7 +20,7 @@ Specifically, this tool parses play-by-play text to generate:
 ## Usage
 1. **Install dependencies:**
 ```bash
-pip -r install requirements.txt
+pip install -r requirements.txt
 ```
 
 2. **Run the script for the season of choice:**
