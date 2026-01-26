@@ -434,11 +434,18 @@ if __name__ == '__main__':
     script_directory = os.path.dirname(os.path.abspath(__file__))
     # Combine folder path with filename
     game_log = os.path.join(script_directory, filename)
+
+    # Set the starting lineup
     current_lineup = starting_lineup(player_stats)
     print(f"Starting Lineup: {current_lineup}")
-    #grab_time_played(game_log, player_stats)
+
+    # Note: Time played extraction currently does not work
+    # grab_time_played(game_log, player_stats)
+
     plays, unh_plays, opponent_plays = parse_play_by_play(game_log)
     print(f"Plays to process (total {len(plays)})")
+
     process_stats(player_stats, current_lineup, plays, unh_plays, opponent_plays, team_stats)
 
+# Final printout
 display_results(team_stats, player_stats, score)
