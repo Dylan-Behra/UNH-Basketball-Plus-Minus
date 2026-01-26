@@ -418,7 +418,7 @@ def display_results(team_stats, player_stats, score):
     print("=" * 130)
     print("Opponent Team Stats:")
     print(team_stats["Opponent"])
-    print("=" * 130 + "/n")
+    print("=" * 130)
     print("UNH Player Stats:")
     for player, stats in player_stats.items():
         print(f"{stats["name"]}:")
@@ -442,7 +442,7 @@ if __name__ == '__main__':
     print(f"Starting Lineup: {current_lineup}")
 
     # Note: Time played extraction currently does not work
-    # grab_time_played(game_log, player_stats)
+    # extract_time_played(game_log, player_stats)
 
     plays, unh_plays, opponent_plays = parse_play_by_play(game_log)
     print(f"Plays to process (total {len(plays)})")
