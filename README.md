@@ -58,6 +58,10 @@ GRAHAM,JACK:
  turnover_margin: -3
 ```
 
+## Coaching Summaries
+The application of this project is to provide the coaching staff with excel summaries such as the following (result of `12-06-2025 vs BU.pdf`):
+
+![Coach Summary Report](visuals/coach_summary_example.png)
 
  ## Future Improvements 
  * Automate starting lineup extraction
